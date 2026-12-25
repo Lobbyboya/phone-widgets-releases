@@ -1,2 +1,2 @@
 # phone-widgets-releases
-APKs do app Meus Widgets (uso pessoal)
+APKs of the Meus Widgets (My Widgets) app, for personal use. The app's interface is in Portuguese.
